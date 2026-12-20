@@ -1,0 +1,4 @@
+# Release assets belong in GitHub Releases.
+*
+!.gitignore
+!README.md
